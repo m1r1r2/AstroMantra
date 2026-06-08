@@ -1,0 +1,209 @@
+{
+  "theme_and_archetype": {
+    "domain": "Astrology, Wellness, Spirituality",
+    "archetype": "Archetype 5: Luxury",
+    "mode": "Dark Theme",
+    "rationale": "Elevate astrology from typical generic apps to an 'Old Money Spiritual' experience. Focus on deep velvet purples, matte golds, layered depth, and typography-led hierarchy. Avoid harsh neons or pure blacks."
+  },
+  "color_system": {
+    "background_base": "#0A0512",
+    "surface_layer_1": "#170D26",
+    "surface_layer_2": "#23153A",
+    "surface_layer_3": "#3B265E",
+    "accent_primary": "#D4AF37",
+    "accent_primary_dim": "rgba(212, 175, 55, 0.15)",
+    "accent_secondary": "#6A1B9A",
+    "text_primary": "#F5F0FA",
+    "text_secondary": "#B3A6C7",
+    "border_subtle": "rgba(255, 255, 255, 0.1)",
+    "border_gold": "rgba(212, 175, 55, 0.3)",
+    "success": "#03DAC6",
+    "error": "#CF6679",
+    "tab_bar_bg": "rgba(10, 5, 18, 0.9)"
+  },
+  "typography": {
+    "font_families": {
+      "heading": "PlayfairDisplay_700Bold",
+      "body_bold": "Manrope_700Bold",
+      "body_regular": "Manrope_400Regular"
+    },
+    "scales": {
+      "h1": { "fontSize": 32, "lineHeight": 40, "fontFamily": "PlayfairDisplay_700Bold", "color": "#F5F0FA" },
+      "h2": { "fontSize": 24, "lineHeight": 32, "fontFamily": "PlayfairDisplay_700Bold", "color": "#F5F0FA" },
+      "h3": { "fontSize": 18, "lineHeight": 26, "fontFamily": "PlayfairDisplay_700Bold", "color": "#D4AF37" },
+      "body_large": { "fontSize": 16, "lineHeight": 24, "fontFamily": "Manrope_400Regular", "color": "#F5F0FA" },
+      "body_medium": { "fontSize": 14, "lineHeight": 20, "fontFamily": "Manrope_400Regular", "color": "#B3A6C7" },
+      "body_small": { "fontSize": 12, "lineHeight": 18, "fontFamily": "Manrope_400Regular", "color": "#B3A6C7" },
+      "overline": { "fontSize": 10, "lineHeight": 14, "fontFamily": "Manrope_700Bold", "color": "#D4AF37", "textTransform": "uppercase", "letterSpacing": 1.5 }
+    }
+  },
+  "spacing_and_layout": {
+    "xs": 4,
+    "sm": 8,
+    "md": 16,
+    "lg": 24,
+    "xl": 32,
+    "xxl": 48,
+    "screen_padding": 24,
+    "border_radii": {
+      "sm": 8,
+      "md": 16,
+      "lg": 24,
+      "xl": 32,
+      "pill": 9999
+    }
+  },
+  "components_specs": {
+    "primary_button": {
+      "backgroundColor": "#D4AF37",
+      "borderRadius": 9999,
+      "paddingVertical": 16,
+      "paddingHorizontal": 32,
+      "alignItems": "center",
+      "textStyle": { "color": "#0A0512", "fontFamily": "Manrope_700Bold", "fontSize": 16 }
+    },
+    "secondary_button_outline": {
+      "backgroundColor": "transparent",
+      "borderColor": "#D4AF37",
+      "borderWidth": 1,
+      "borderRadius": 9999,
+      "paddingVertical": 16,
+      "paddingHorizontal": 32,
+      "alignItems": "center",
+      "textStyle": { "color": "#D4AF37", "fontFamily": "Manrope_700Bold", "fontSize": 16 }
+    },
+    "card_premium": {
+      "backgroundColor": "#170D26",
+      "borderRadius": 24,
+      "padding": 24,
+      "borderColor": "rgba(212, 175, 55, 0.15)",
+      "borderWidth": 1,
+      "overflow": "hidden"
+    },
+    "input_field": {
+      "backgroundColor": "#23153A",
+      "borderRadius": 12,
+      "paddingHorizontal": 16,
+      "paddingVertical": 14,
+      "color": "#F5F0FA",
+      "fontFamily": "Manrope_400Regular",
+      "borderColor": "rgba(255, 255, 255, 0.1)",
+      "borderWidth": 1
+    },
+    "chip_active": {
+      "backgroundColor": "#D4AF37",
+      "borderRadius": 9999,
+      "paddingVertical": 8,
+      "paddingHorizontal": 16,
+      "textStyle": { "color": "#0A0512", "fontFamily": "Manrope_700Bold", "fontSize": 14 }
+    },
+    "chip_inactive": {
+      "backgroundColor": "#23153A",
+      "borderRadius": 9999,
+      "paddingVertical": 8,
+      "paddingHorizontal": 16,
+      "borderWidth": 1,
+      "borderColor": "rgba(255, 255, 255, 0.1)",
+      "textStyle": { "color": "#B3A6C7", "fontFamily": "Manrope_400Regular", "fontSize": 14 }
+    },
+    "bottom_tab_bar": {
+      "backgroundColor": "rgba(10, 5, 18, 0.95)",
+      "borderTopColor": "rgba(255, 255, 255, 0.05)",
+      "borderTopWidth": 1,
+      "height": 80,
+      "paddingBottom": 20,
+      "activeTintColor": "#D4AF37",
+      "inactiveTintColor": "#B3A6C7"
+    }
+  },
+  "screen_guidelines": {
+    "splash_onboarding": {
+      "layout": "Full screen image with dark bottom gradient overlay.",
+      "visuals": "Use mystical woman image for hero. LinearGradient from transparent to #0A0512 at the bottom.",
+      "content": "Large H1 title 'Discover Your Cosmic Path', Primary Button 'Get Started' pinned to bottom.",
+      "test_ids": ["onboarding-next-button", "onboarding-skip-button"]
+    },
+    "login_signup": {
+      "layout": "Mystical starry background with a Bottom Sheet (surface_layer_1) for inputs.",
+      "visuals": "Bottom sheet has borderTopLeftRadius/RightRadius 32. Minimalist input for Phone Number.",
+      "content": "H2 'Enter your number', text input, 'Send OTP' primary button.",
+      "test_ids": ["login-phone-input", "login-submit-button"]
+    },
+    "home": {
+      "layout": "Sticky header with user greeting & Wallet balance. ScrollView for content.",
+      "sections": [
+        "Daily Horoscope Card: card_premium style, large zodiac icon, glowing accent.",
+        "Services Grid (Bento style): Chat, Call, Kundali, Match Making. Icons in gold.",
+        "Live Astrologers: Horizontal ScrollView of circular avatars with 'LIVE' badges.",
+        "Festivals: Wide cards with starry backgrounds."
+      ],
+      "test_ids": ["home-wallet-button", "home-service-chat", "home-service-call", "home-horoscope-card"]
+    },
+    "kundali": {
+      "layout": "Form layout with generous spacing (xl) between groups.",
+      "visuals": "Inputs stacked. Use standard native Pickers or styled modals for DOB/Time/Place.",
+      "content": "Fields for Name, Gender, DOB, Time of Birth, Place. 'Generate Kundali' button at bottom.",
+      "test_ids": ["kundali-name-input", "kundali-submit-button"]
+    },
+    "match_making": {
+      "layout": "Two symmetrical columns/cards for 'Boy Details' and 'Girl Details'.",
+      "visuals": "Connect the two cards visually with an overlapping heart or intertwined rings icon.",
+      "content": "Forms in each card. 'Check Compatibility' primary button.",
+      "test_ids": ["match-boy-name-input", "match-girl-name-input", "match-submit-button"]
+    },
+    "reports": {
+      "layout": "Vertical ScrollView with 2-column grid or wide cards.",
+      "visuals": "Each report card (Career, Wealth, Marriage) has an illustration icon and pricing.",
+      "content": "Title, short description, price, 'Buy Now' secondary_button_outline.",
+      "test_ids": ["report-card-career", "report-buy-button"]
+    },
+    "astrologer_list": {
+      "layout": "Horizontal ScrollView for Filter Chips pinned below header. Vertical FlatList for astrologers.",
+      "visuals": "Astrologer Card: Avatar on left, Details on right. Price per min in gold. Chat/Call buttons.",
+      "content": "Filters: All, Vedic, Tarot, Vastu. Card details: Name, Rating (★), Experience.",
+      "test_ids": ["filter-chip-vedic", "astrologer-card-0", "astrologer-chat-button"]
+    },
+    "astrologer_profile": {
+      "layout": "Parallax header with large Avatar, followed by details sheet.",
+      "visuals": "Sticky bottom bar containing 'Chat @ ₹20/min' and 'Call @ ₹20/min'.",
+      "content": "About section, Languages, Expertise tags, User Reviews.",
+      "test_ids": ["profile-chat-button", "profile-call-button", "profile-review-list"]
+    },
+    "chat_call_list": {
+      "layout": "Standard list view.",
+      "visuals": "List items with Avatar, Name, Last Message, Timestamp. Unread indicator dot (gold).",
+      "content": "Empty state should show a mystical illustration 'No cosmic connections yet'.",
+      "test_ids": ["chat-list-item-0", "call-history-tab"]
+    },
+    "wallet": {
+      "layout": "Top prominent card for Balance. Grid for quick recharge amounts.",
+      "visuals": "Balance card uses gold gradient or border_gold. Transaction history list below.",
+      "content": "'Available Balance', 'Recharge Account', 'Recent Transactions'.",
+      "test_ids": ["wallet-balance-card", "wallet-recharge-button", "wallet-transaction-list"]
+    },
+    "profile_settings": {
+      "layout": "List of menu options with right chevrons.",
+      "visuals": "User summary at top. Grouped menu items in surface_layer_1 cards.",
+      "content": "My Orders, Saved Kundali, Settings, Help & Support, Logout.",
+      "test_ids": ["settings-orders-link", "settings-logout-button"]
+    }
+  },
+  "media_urls": {
+    "onboarding_hero": "https://images.pexels.com/photos/6931870/pexels-photo-6931870.jpeg",
+    "background_milky_way": "https://images.pexels.com/photos/27977090/pexels-photo-27977090.jpeg",
+    "background_stars": "https://images.pexels.com/photos/7952546/pexels-photo-7952546.jpeg",
+    "astrologer_avatars": [
+      "https://images.unsplash.com/photo-1725033489648-a819750348eb",
+      "https://images.unsplash.com/photo-1749639002356-7dac5abc8d0c",
+      "https://images.unsplash.com/photo-1497487231007-0a45e7b4b68a"
+    ]
+  },
+  "instructions_to_main_agent": {
+    "fonts": "Use expo-font to load @expo-google-fonts/playfair-display (700Bold) and @expo-google-fonts/manrope (400Regular, 700Bold). If not loading, fallback to standard native serif/sans-serif.",
+    "icons": "Use @expo/vector-icons. Prefer Ionicons (e.g., 'star', 'chatbubble-outline') or MaterialCommunityIcons. Use gold (#D4AF37) for active tab and icons in premium cards.",
+    "gradients": "Use expo-linear-gradient for backgrounds where depth is needed (e.g., overlay on onboarding, or premium cards).",
+    "shadows": "Rely on slight borders (border_subtle or border_gold) instead of heavy box-shadows, matching the dark luxury E1 archetype.",
+    "testing": "Ensure EVERY interactive TouchableOpacity, Pressable, Button, or TextInput includes a data-testid attribute from the specs.",
+    "navigation": "Implement a Stack Navigator wrapping a Bottom Tab Navigator. Tabs: Home, Chat, Call, Reports, Profile."
+  }
+}
